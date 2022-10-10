@@ -50,3 +50,12 @@ Terminer l'installation d'ESXi en appuyant sur `F11` et attendre la fin de l'ins
 Une fois l'installation terminée, appuyer sur `entrer` pour redémarrer la machine virtuelle qui se relancera seule par la suite.
 
 
+## Connexion à ESXi
+
+Lorsque la machine virtuelle est redémarrée, vous aurez une page similaire à celle-ci.
+
+![8](https://user-images.githubusercontent.com/64077468/194962265-d308e782-70c3-40d9-8529-4b86973a8cdd.JPG)
+
+L'information utile pour la connexion à l'interface de gestion d'ESXi est dans la `zone jaune `, il s'agit de `l'adresse HTTPS`.
+
+Il suffit d'ouvrir un navigateur et de taper l'adresse IP se trouvant dans l'adresse HTTPS.
