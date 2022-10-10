@@ -27,3 +27,11 @@ Terminer la création de la machine virtuelle en cliquant sur `next` puis `finis
 
 ## Installation et configuration d'ESXi
 
+Commencer par `lancer` la machine virtuelle ESXi et attendre qu'elle termine de se lancer.
+
+![4](https://user-images.githubusercontent.com/64077468/194958416-38720d55-bbf4-4e86-b07d-2702ea82177e.JPG)
+
+Une fois le premier message d'installation affiché, appuyer sur `enter` pour continuer.
+
+![5](https://user-images.githubusercontent.com/64077468/194958756-bf7c7e8f-e5d1-4ddf-ab7b-1b971c955d96.JPG)
+
