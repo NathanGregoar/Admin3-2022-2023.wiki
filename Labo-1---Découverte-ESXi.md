@@ -6,7 +6,7 @@
 * [ESXi](https://customerconnect.vmware.com/fr/downloads/info/slug/datacenter_cloud_infrastructure/vmware_vsphere/7_0) (Hyperviseur de type 1 créé par VMware qui permet de déployer des ordinateurs virtuels)
 * [CentOS](https://www.centos.org/download/) (Distribution Linux)
 
-## Installation d'ESXi sur VMWare
+## Création de la machine virtuelle ESXi sur VMWare
 
 La première étape est l'installation d'ESXi sur VMWare.
 
@@ -23,3 +23,7 @@ Cliquer sur `next` jusqu'au choix de l'espace de stockage et remplacer 142Gb par
 ![3](https://user-images.githubusercontent.com/64077468/194957227-accfcb6f-0456-44ef-847a-5621acc4362a.JPG)
 
 Terminer la création de la machine virtuelle en cliquant sur `next` puis `finish`.
+
+
+## Installation et configuration d'ESXi
+
