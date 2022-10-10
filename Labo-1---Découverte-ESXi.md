@@ -45,3 +45,8 @@ Choisir un mot de passe pour le compte root et le confirmer puis appuyer sur `en
 
 ![7](https://user-images.githubusercontent.com/64077468/194960974-f9740a97-aaab-48e9-9656-243cdd2ba2c4.JPG)
 
+Terminer l'installation d'ESXi en appuyant sur `F11` et attendre la fin de l'installation. 
+
+Une fois l'installation terminée, appuyer sur `entrer` pour redémarrer la machine virtuelle qui se relancera seule par la suite.
+
+
