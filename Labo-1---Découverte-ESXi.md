@@ -35,3 +35,13 @@ Une fois le premier message d'installation affiché, appuyer sur `enter` pour co
 
 ![5](https://user-images.githubusercontent.com/64077468/194958756-bf7c7e8f-e5d1-4ddf-ab7b-1b971c955d96.JPG)
 
+Accepter les conditions d'utilisations d'ESXi en appuyant sur `F11` et vérifier que le stockage est correctement sélectionné puis appuyer sur `entrer` pour continuer.
+
+![6](https://user-images.githubusercontent.com/64077468/194959719-44233de8-de69-482b-a49d-7cde9316fa59.JPG)
+
+Sélectionné la langue souhaitée pour le clavier de la machine ESXi en utilisant les flèches du clavier puis appuyer sur `enter`.
+
+Choisir un mot de passe pour le compte root et le confirmer puis appuyer sur `entrer` pour continuer la configuration.
+
+![7](https://user-images.githubusercontent.com/64077468/194960974-f9740a97-aaab-48e9-9656-243cdd2ba2c4.JPG)
+
