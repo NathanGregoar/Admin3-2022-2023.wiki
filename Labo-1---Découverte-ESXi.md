@@ -8,7 +8,7 @@
 
 ## Création de la machine virtuelle ESXi sur VMWare
 
-La première étape est l'installation d'ESXi sur VMWare.
+La première étape est la création de la machine virtuelle ESXi sur VMWare.
 
 Nous allons donc créer une nouvelle machine virtuelle sur VMWare grâce au menu `File`.
 
