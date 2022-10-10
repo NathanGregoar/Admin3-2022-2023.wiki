@@ -10,8 +10,15 @@
 
 La première étape est l'installation d'ESXi sur VMWare.
 
-Nous allons donc créer une nouvelle machine virtuelle sur VMWare grâce au menu File.
+Nous allons donc créer une nouvelle machine virtuelle sur VMWare grâce au menu `File`.
 
 ![1](https://user-images.githubusercontent.com/64077468/194956058-aa3e5490-5139-401f-b426-8bd4f6aab0a3.JPG)
 
 Ensuite, cliquer sur `next` jusqu'au choix de l'ISO utilisé et sélectionner l'`ISO ESXi`
+
+![2](https://user-images.githubusercontent.com/64077468/194956549-ab028e50-4c8f-4de3-94df-3ea9796bb5e5.JPG)
+
+Cliquer sur `next` jusqu'au choix de l'espace de stockage et remplacer 142Gb par `20Gb`
+
+![3](https://user-images.githubusercontent.com/64077468/194957227-accfcb6f-0456-44ef-847a-5621acc4362a.JPG)
+
