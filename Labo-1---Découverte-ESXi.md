@@ -33,7 +33,7 @@ Commencer par `lancer` la machine virtuelle ESXi et attendre qu'elle termine de 
 
 ![4](https://user-images.githubusercontent.com/64077468/194958416-38720d55-bbf4-4e86-b07d-2702ea82177e.JPG)
 
-Une fois le premier message d'installation affiché, appuyer sur `enter` pour continuer.
+Une fois le premier message d'installation affiché, appuyer sur `enter` pour continuer (n'oublier pas de bien cliquer sur l'écran de la VM pour que le curseur soit utilisable dans la VM).
 
 ![5](https://user-images.githubusercontent.com/64077468/194958756-bf7c7e8f-e5d1-4ddf-ab7b-1b971c955d96.JPG)
 
@@ -43,7 +43,7 @@ Accepter les conditions d'utilisations d'ESXi en appuyant sur `F11` et vérifier
 
 Sélectionné la langue souhaitée pour le clavier de la machine ESXi en utilisant les flèches du clavier puis appuyer sur `enter`.
 
-Choisir un mot de passe pour le compte root et le confirmer puis appuyer sur `entrer` pour continuer la configuration.
+Choisir un mot de passe pour le compte root et le confirmer puis appuyer sur `entrer` pour continuer la configuration. Attention le mot de passe doit contenir au moins 7 caractères dont un spécial.
 
 ![7](https://user-images.githubusercontent.com/64077468/194960974-f9740a97-aaab-48e9-9656-243cdd2ba2c4.JPG)
 
