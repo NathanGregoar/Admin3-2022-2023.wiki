@@ -68,41 +68,46 @@ Vous arrivez sur la page de connexion et vous devrez simplement vous connecter a
 
 Prérequis : Une machine virtuelle ESXi 
 
-### Installation et configuration du serveur Web Centos
+### Installation et configuration d'une Centos 7
 
 Une fois connecté à distance sur votre machine virtuelle ESXI, dans l'onglet `Hôte` qui se trouve à gauche.
 Aller sur `Créer/Enregistrer une VM `
 
 ![homepag](https://user-images.githubusercontent.com/64150556/195065750-291e9d8f-ad1d-4f53-ba12-670b918e1509.png)
 
-Vous entrez donc dans le menu de création d'un VM, choisissez alors `créer une machine virtuelle`
+Vous entrez donc dans le menu de création d'une VM, choisissez alors `créer une machine virtuelle`
 
 ![crea1](https://user-images.githubusercontent.com/64150556/195066207-69da0ee1-486f-4eff-8ac8-1262e63318a4.png)
 
-Ensuite il faut donner un nom à votre VM (de préférence un nom en rapport avec sa fonctionnalité, ici `server_web`. 
-Spécifier la compatibilité, dans notre cas c'est la Machine virtuelle ESXi7.0. 
-Choisir  la famille du système d'exploitation invités, ici Linux et choisir aussi la version, Centos 7.
-Appuyer ensuite sur `suivant`.
+Ensuite il faut donner un nom à la VM (de préférence un nom en rapport avec sa fonctionnalité, ici `server_web` pour la première. 
+Spécifier la compatibilité, dans ce cas c'est : Machine virtuelle ESXi7.0. 
+Choisir  la famille du système d'exploitation invité, ici Linux et choisir aussi la version, Centos 7.
+Appuyer sur `suivant`.
 
 ![crea2](https://user-images.githubusercontent.com/64150556/195067067-c2ba5fef-ca31-4c1d-95ae-dccad7e0bfe8.png)
 
-L'étape suivante et la sélection du stockage. Pour cela il faut choisir le data store que vous souhaitez. (nous verrons la création de datastore un peu plus loin dans le rapport)
+L'étape suivante et la sélection du stockage. Pour cela il faut choisir le datastore souhaité. (nous verrons la création de datastore un peu plus loin dans le rapport)
 
 ![crea3](https://user-images.githubusercontent.com/64150556/195068390-e5e169fe-74af-401f-bda8-68886741ed85.png)
 
-La dernière étape consiste à configurer la VM, choisir les différents paramètres. Attention vous pouvez avoir une erreur durant cette étape, il faut que la capacité du disque dure soit en dessous de la capacité max du datastore.(4Go sont largement suffisance dans notre cas). Cliquer ensuite sur `suivant`. 
+La dernière étape consiste à configurer la VM, choisir les différents paramètres. Attention vous pouvez avoir une erreur durant cette étape, il faut que la capacité du disque dur soit en dessous de la capacité max du datastore.(4Go sont largement suffisance dans notre cas). Cliquer sur `suivant`. 
 
 ![crea4](https://user-images.githubusercontent.com/64150556/195070351-fd382013-6038-481b-8547-1ecc01f4ec67.png)
 
 Et enfin l'installeur proposer un récapitulatif de la configuration et des paramètres de la VM. 
 
-Il suffit dont de suivre le même procédé pour la seconde machine virtuelle. 
+Il suffit donc de suivre le même procédé pour la seconde machine virtuelle. 
 
 ## 3. Configuration du serveur web
+
 ## 4. Configuration de la machine "client"
+
 ## 5. Configurer le vswitch de votre hyperviseur afin d’avoir deux ports groups (VLANs)
+
 ## 6. Créer et configurer une machine virtuelle qui servira de routeur entre ces deux ports groups
+
 ## 7. Déplacer le client dans un des port group
+
 ## 8. Déplacer le serveur web dans l’autre port group
 
 
