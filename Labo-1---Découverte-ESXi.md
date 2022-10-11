@@ -6,7 +6,7 @@
 * [ESXi](https://customerconnect.vmware.com/fr/downloads/info/slug/datacenter_cloud_infrastructure/vmware_vsphere/7_0) (Hyperviseur de type 1 créé par VMware qui permet de déployer des ordinateurs virtuels)
 * [CentOS](https://www.centos.org/download/) (Distribution Linux)
 
-## Création de la machine virtuelle ESXi sur VMWare
+## 1 Création de la machine virtuelle ESXi sur VMWare
 
 La première étape est la création de la machine virtuelle ESXi sur VMWare.
 
@@ -63,3 +63,5 @@ L'information utile pour la connexion à l'interface de gestion d'ESXi est dans 
 Vous arrivez sur la page de connexion et vous devrez simplement vous connecter avec `root` et `votre mot de passe`
 
 ![9](https://user-images.githubusercontent.com/64077468/194963433-e2cb828a-8cde-402c-b04d-a4d35efd9256.JPG)
+
+## 2 Création de deux machine virtuelles Centos7 sur ESXI
